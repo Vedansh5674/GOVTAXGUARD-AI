@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    { "id": "1", "name": "TechCorp Solutions", "val": 20, "group": 1 },
+    { "id": "2", "name": "Global Logistics", "val": 15, "group": 2 },
+    { "id": "3", "name": "Future Retail", "val": 10, "group": 3 },
+    { "id": "4", "name": "HealthFirst Inc.", "val": 12, "group": 1 },
+    { "id": "5", "name": "Quantum Dynamics", "val": 18, "group": 4 },
+    { "id": "6", "name": "Elite Exports", "val": 14, "group": 2 },
+    { "id": "7", "name": "Apex Media", "val": 10, "group": 3 },
+    { "id": "8", "name": "Skyline Real Estate", "val": 25, "group": 5 },
+    { "id": "9", "name": "Alpha Director", "val": 5, "group": 6 },
+    { "id": "10", "name": "Shell Entity A", "val": 8, "group": 7 },
+    { "id": "11", "name": "Shell Entity B", "val": 8, "group": 7 },
+    { "id": "12", "name": "Offshore Holdco", "val": 15, "group": 8 }
+  ],
+  "links": [
+    { "source": "1", "target": "2", "value": 500000, "type": "payment" },
+    { "source": "2", "target": "3", "value": 200000, "type": "transfer" },
+    { "source": "5", "target": "6", "value": 1200000, "type": "wire" },
+    { "source": "8", "target": "1", "value": 2400000, "type": "consultancy" },
+    { "source": "9", "target": "8", "value": 100000, "type": "dividend" },
+    
+    { "source": "10", "target": "11", "value": 1500000, "type": "circular_A" },
+    { "source": "11", "target": "12", "value": 1500000, "type": "circular_B" },
+    { "source": "12", "target": "10", "value": 1500000, "type": "circular_C" },
+    
+    { "source": "6", "target": "1", "value": 3000000, "type": "repeated_high" },
+    { "source": "6", "target": "1", "value": 2500000, "type": "repeated_high" },
+    
+    { "source": "6", "target": "7", "value": 300000, "type": "service" },
+    { "source": "4", "target": "2", "value": 15000, "type": "subscription" }
+  ]
+}

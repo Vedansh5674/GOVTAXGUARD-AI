@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "businessId": "1",
+    "businessName": "TechCorp Solutions",
+    "type": "Amount Mismatch",
+    "severity": "CRITICAL",
+    "reason": "Mismatched tax reporting between GST and Bank Statements (88% deviation).",
+    "time": "2 mins ago",
+    "amount": "₹2,400,000"
+  },
+  {
+    "id": "6",
+    "businessId": "10",
+    "businessName": "Shell Entity A",
+    "type": "Fraud Pattern: Circular Trading",
+    "severity": "CRITICAL",
+    "reason": "AI matched pattern A → B → C → A. Funds move through three entities but return to source, likely for illegal ITC claims.",
+    "time": "Just Now",
+    "amount": "₹4,500,000 Total Cycle"
+  },
+  {
+    "id": "7",
+    "businessId": "6",
+    "businessName": "Elite Exports",
+    "type": "Fraud Pattern: High-Value Repetition",
+    "severity": "HIGH",
+    "reason": "Repeated high-value transfers (>₹1M each) detected between Elite Exports and TechCorp within 24 hours.",
+    "time": "5 mins ago",
+    "amount": "₹5,500,000 Aggregated"
+  },
+  {
+    "id": "2",
+    "businessId": "3",
+    "businessName": "Future Retail",
+    "type": "Fraud Loop",
+    "severity": "CRITICAL",
+    "reason": "Circular transaction detected between Shell Entity A and Shell Entity B.",
+    "time": "15 mins ago",
+    "amount": "₹1,500,000"
+  },
+  {
+    "id": "3",
+    "businessId": "2",
+    "businessName": "Global Logistics",
+    "type": "Suspicious Bank Transfer",
+    "severity": "HIGH",
+    "reason": "Sudden large outbound transfer to a high-risk jurisdictions bank account.",
+    "time": "1 hour ago",
+    "amount": "₹350,000"
+  },
+  {
+    "id": "4",
+    "businessId": "4",
+    "businessName": "HealthFirst Inc.",
+    "type": "Identity Anomaly",
+    "severity": "MEDIUM",
+    "reason": "Director name does not match linked bank account records.",
+    "time": "4 hours ago",
+    "amount": "₹0"
+  }
+]

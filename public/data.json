@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "businessName": "TechCorp Solutions",
+    "reportedAmount": 1250000,
+    "expectedAmount": 850000,
+    "bank": "HDFC Bank",
+    "gap": 400000,
+    "riskLevel": "HIGH",
+    "riskScore": 88,
+    "fraudReason": "The large unexplained gap in reported income VS expected bank transactions suggests a potential tax evasion attempt.",
+    "connections": ["Director A (Suspicious Link)", "Bank of New York (Wire Path)", "Entity B (Offshore)"]
+  },
+  {
+    "id": "2",
+    "businessName": "Global Logistics",
+    "reportedAmount": 3400000,
+    "expectedAmount": 3200000,
+    "bank": "ICICI Bank",
+    "gap": 200000,
+    "riskLevel": "MEDIUM",
+    "riskScore": 45,
+    "fraudReason": "Slight discrepancies in transaction volume across Q3 that deviate from seasonal norms.",
+    "connections": ["ICICI Bank (Verified)", "Logistics Sub-Group C"]
+  },
+  {
+    "id": "3",
+    "businessName": "Future Retail",
+    "reportedAmount": 750000,
+    "expectedAmount": 745000,
+    "bank": "Axis Bank",
+    "gap": 5000,
+    "riskLevel": "LOW",
+    "riskScore": 12,
+    "fraudReason": "Minor accounting rounding error; consistent with historical performance and standard audit trails.",
+    "connections": ["Axis Bank (Verified)", "Supplier X"]
+  },
+  {
+    "id": "4",
+    "businessName": "HealthFirst Inc.",
+    "reportedAmount": 2200000,
+    "expectedAmount": 2180000,
+    "bank": "SBI",
+    "gap": 20000,
+    "riskLevel": "LOW",
+    "riskScore": 8,
+    "fraudReason": "Consistent reporting; minimal deviation from expected revenue patterns.",
+    "connections": ["SBI (Verified)", "Director E"]
+  },
+  {
+    "id": "5",
+    "businessName": "Quantum Dynamics",
+    "reportedAmount": 5600000,
+    "expectedAmount": 4200000,
+    "bank": "HDFC Bank",
+    "gap": 1400000,
+    "riskLevel": "HIGH",
+    "riskScore": 92,
+    "fraudReason": "A major surge in cash transactions without corresponding invoices, significantly exceeding the business's line of credit.",
+    "connections": ["Unknown Entity X", "HDFC Bank (Suspicious Activity)", "Shareholder G"]
+  },
+  {
+    "id": "6",
+    "businessName": "Elite Exports",
+    "reportedAmount": 1800000,
+    "expectedAmount": 1500000,
+    "bank": "ICICI Bank",
+    "gap": 300000,
+    "riskLevel": "MEDIUM",
+    "riskScore": 55,
+    "fraudReason": "Frequent international wire transfers without clear documentation or corresponding product shipment data.",
+    "connections": ["Overseas Bank B", "Director F", "Exporter C"]
+  },
+  {
+    "id": "7",
+    "businessName": "Apex Media",
+    "reportedAmount": 450000,
+    "expectedAmount": 448000,
+    "bank": "PNB",
+    "gap": 2000,
+    "riskLevel": "LOW",
+    "riskScore": 10,
+    "fraudReason": "Standard performance metrics with negligible variance in reporting.",
+    "connections": ["PNB (Verified)", "Advertiser D"]
+  },
+  {
+    "id": "8",
+    "businessName": "Skyline Real Estate",
+    "reportedAmount": 8900000,
+    "expectedAmount": 6500000,
+    "bank": "HDFC Bank",
+    "gap": 2400000,
+    "riskLevel": "HIGH",
+    "riskScore": 95,
+    "fraudReason": "Multiple high-value property sales without proper tax disclosure or corresponding bank verification of funds origin.",
+    "connections": ["Buyer Z", "HDFC Bank (Incomplete Disclosure)", "Shell Company A"]
+  }
+]
